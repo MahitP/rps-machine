@@ -57,7 +57,7 @@ The normalized tensor is passed to `model.predict()`, which returns an array of 
 
 1. Clone the repository and navigate to the project directory:
    ```bash
-   cd rock-paper-scissors-ai
+   cd rps-machine
    ```
 2. Create a virtual environment and install dependencies:
    ```bash
