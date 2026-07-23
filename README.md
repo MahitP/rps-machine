@@ -89,5 +89,5 @@ The normalized tensor is passed to `model.predict()`, which returns an array of 
 
 ## Author
 
-**MahitP**
+Mahit Pulavarthi — [github.com/MahitP](https://github.com/MahitP)
 
