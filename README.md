@@ -84,3 +84,10 @@ The normalized tensor is passed to `model.predict()`, which returns an array of 
 
 - **Inference Pipeline:** Successfully mapping raw webcam pixel data to a structured tensor format for real-time ML inference.
 - **Hardware Integration:** Binding machine learning outputs to user input events (`cv2.waitKey`) to create synchronized, interactive software.
+
+---
+
+## Author
+
+**MahitP**
+
